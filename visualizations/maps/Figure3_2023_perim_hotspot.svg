@@ -23,9 +23,9 @@
      inkscape:pagecheckerboard="0"
      inkscape:deskcolor="#d1d1d1"
      inkscape:document-units="pt"
-     inkscape:zoom="2.2549821"
-     inkscape:cx="539.2504"
-     inkscape:cy="499.78224"
+     inkscape:zoom="0.72246888"
+     inkscape:cx="265.75539"
+     inkscape:cy="548.12049"
      inkscape:window-width="1470"
      inkscape:window-height="923"
      inkscape:window-x="0"
@@ -149093,69 +149093,72 @@
          style="stroke-width: 0.85; stroke: #930CB8;"
          id="circle24863" />
       <circle
-         cx="123.35"
-         cy="359.01"
+         cx="199.13181"
+         cy="418.18213"
          r="12.76"
-         style="stroke-width: 0.75; stroke: #4D4D4D;"
+         style="stroke:#4d4d4d;stroke-width:0.75"
          id="circle24864" />
       <polygon
-         points="113.76,372.73 121.54,342.10 123.54,363.26 "
-         style="stroke-width: 0.75; stroke: #4D4D4D; fill: #4D4D4D;"
-         id="polygon24864" />
+         points="113.76,372.73 121.54,342.1 123.54,363.26 "
+         style="fill:#4d4d4d;stroke:#4d4d4d;stroke-width:0.75"
+         id="polygon24864"
+         transform="translate(75.781811,59.172099)" />
       <polygon
-         points="134.92,370.73 121.54,342.10 123.54,363.26 "
-         style="stroke-width: 0.75; stroke: #4D4D4D; fill: #FFFFFF;"
-         id="polygon24865" />
+         points="134.92,370.73 121.54,342.1 123.54,363.26 "
+         style="fill:#ffffff;stroke:#4d4d4d;stroke-width:0.75"
+         id="polygon24865"
+         transform="translate(75.781811,59.172099)" />
       <text
-         transform="translate(121.21,338.60) rotate(-5)"
+         transform="rotate(-5,4653.7353,-2057.0411)"
          text-anchor="middle"
-         style="font-size: 8.00px;fill: #4D4D4D; font-family: &quot;Arial&quot;;"
-         textLength="5.78px"
+         style="font-size:8px;font-family:Arial;fill:#4d4d4d"
+         textLength="5.7800002"
          lengthAdjust="spacingAndGlyphs"
          id="text24865">N</text>
       <rect
-         x="72.82"
-         y="386.97"
+         x="148.60181"
+         y="446.14212"
          width="14.24"
-         height="7.09"
-         style="stroke-width: 0.75; stroke: #4D4D4D; fill: #000000;"
+         height="7.0900002"
+         style="fill:#000000;stroke:#4d4d4d;stroke-width:0.75"
          id="rect24865" />
       <rect
-         x="87.06"
-         y="386.97"
+         x="162.84181"
+         y="446.14212"
          width="14.24"
-         height="7.09"
-         style="stroke-width: 0.75; stroke: #4D4D4D; fill: #FFFFFF;"
+         height="7.0900002"
+         style="fill:#ffffff;stroke:#4d4d4d;stroke-width:0.75"
          id="rect24866" />
-      <rect
-         x="101.29"
-         y="386.97"
-         width="14.24"
-         height="7.09"
-         style="stroke-width: 0.75; stroke: #4D4D4D; fill: #000000;"
-         id="rect24867" />
-      <rect
-         x="115.53"
-         y="386.97"
-         width="14.24"
-         height="7.09"
-         style="stroke-width: 0.75; stroke: #4D4D4D; fill: #FFFFFF;"
-         id="rect24868" />
-      <rect
-         x="129.76"
-         y="386.97"
-         width="14.24"
-         height="7.09"
-         style="stroke-width: 0.75; stroke: #4D4D4D; fill: #000000;"
-         id="rect24869" />
       <text
          x="68.57"
-         y="393.51"
+         y="393.51001"
          text-anchor="end"
-         style="font-size: 8.40px;fill: #4D4D4D; font-family: &quot;Arial&quot;;"
-         textLength="27.53px"
+         style="font-size:8.4px;font-family:Arial;fill:#4d4d4d"
+         textLength="27.530001"
          lengthAdjust="spacingAndGlyphs"
-         id="text24869">100 km</text>
+         id="text24869"
+         transform="translate(75.781811,59.172099)">100 km</text>
+      <rect
+         x="177.07181"
+         y="446.14212"
+         width="14.24"
+         height="7.0900002"
+         style="fill:#000000;stroke:#4d4d4d;stroke-width:0.75"
+         id="rect24867" />
+      <rect
+         x="191.31181"
+         y="446.14212"
+         width="14.24"
+         height="7.0900002"
+         style="fill:#ffffff;stroke:#4d4d4d;stroke-width:0.75"
+         id="rect24868" />
+      <rect
+         x="205.54181"
+         y="446.14212"
+         width="14.24"
+         height="7.0900002"
+         style="fill:#000000;stroke:#4d4d4d;stroke-width:0.75"
+         id="rect24869" />
       <rect
          x="235.52"
          y="173.55"
@@ -149166,150 +149169,151 @@
     </g>
     <g
        clip-path="url(#cpMC4wMHw4NjQuMDB8MC4wMHw1NzYuMDA=)"
-       id="g24882">
+       id="g24882"
+       transform="translate(-43.600494,7.2667463)">
       <rect
-         x="79.62"
-         y="305.45"
-         width="87.36"
+         x="79.620003"
+         y="305.45001"
+         width="87.360001"
          height="29.35"
-         style="stroke-width: 0.00; stroke: none; fill: #FFFFFF;"
+         style="fill:#ffffff;stroke:none;stroke-width:0"
          id="rect24871" />
       <text
-         x="79.62"
-         y="315.30"
-         style="font-size: 12.00px; font-weight: bold; font-family: &quot;Arial&quot;;"
-         textLength="87.36px"
+         x="79.620003"
+         y="315.29999"
+         style="font-weight:bold;font-size:12px;font-family:Arial"
+         textLength="87.360001"
          lengthAdjust="spacingAndGlyphs"
          id="text24871">Fire Perimeters</text>
       <rect
-         x="79.62"
-         y="322.04"
+         x="79.620003"
+         y="322.04001"
          width="12.76"
          height="12.76"
-         style="stroke-width: 0.00; stroke: none;"
+         style="stroke:none;stroke-width:0"
          id="rect24872" />
       <rect
-         x="79.90"
-         y="322.33"
+         x="79.900002"
+         y="322.32999"
          width="12.19"
          height="12.19"
-         style="stroke-width: 0.43; stroke: none; stroke-linecap: butt; stroke-linejoin: miter; fill: #FFD966;"
+         style="fill:#ffd966;stroke:none;stroke-width:0.43;stroke-linecap:butt;stroke-linejoin:miter"
          id="rect24873" />
       <text
-         x="97.85"
+         x="97.849998"
          y="332.72"
-         style="font-size: 12.00px; font-family: &quot;Arial&quot;;"
-         textLength="26.69px"
+         style="font-size:12px;font-family:Arial"
+         textLength="26.690001"
          lengthAdjust="spacingAndGlyphs"
          id="text24873">2023</text>
       <rect
-         x="79.62"
-         y="339.05"
-         width="80.94"
-         height="42.11"
-         style="stroke-width: 0.00; stroke: none; fill: #FFFFFF;"
+         x="79.620003"
+         y="339.04999"
+         width="80.940002"
+         height="42.110001"
+         style="fill:#ffffff;stroke:none;stroke-width:0"
          id="rect24874" />
       <text
-         x="79.62"
+         x="79.620003"
          y="348.91"
-         style="font-size: 12.00px; font-weight: bold; font-family: &quot;Arial&quot;;"
-         textLength="52.00px"
+         style="font-weight:bold;font-size:12px;font-family:Arial"
+         textLength="52"
          lengthAdjust="spacingAndGlyphs"
          id="text24874">Hotspots</text>
       <rect
-         x="79.62"
-         y="355.65"
+         x="79.620003"
+         y="355.64999"
          width="12.76"
          height="12.76"
-         style="stroke-width: 0.00; stroke: none;"
+         style="stroke:none;stroke-width:0"
          id="rect24875" />
       <circle
-         cx="86.00"
-         cy="362.02"
-         r="2.56"
-         style="stroke-width: 0.85; stroke: #3079E0;"
+         cx="86"
+         cy="362.01999"
+         r="2.5599999"
+         style="stroke:#3079e0;stroke-width:0.85"
          id="circle24875" />
       <rect
-         x="79.62"
-         y="368.40"
+         x="79.620003"
+         y="368.39999"
          width="12.76"
          height="12.76"
-         style="stroke-width: 0.00; stroke: none;"
+         style="stroke:none;stroke-width:0"
          id="rect24876" />
       <circle
-         cx="86.00"
+         cx="86"
          cy="374.78"
-         r="2.56"
-         style="stroke-width: 0.85; stroke: #930CB8;"
+         r="2.5599999"
+         style="stroke:#930cb8;stroke-width:0.85"
          id="circle24876" />
       <text
-         x="97.85"
-         y="366.32"
-         style="font-size: 12.00px; font-family: &quot;Arial&quot;;"
-         textLength="45.36px"
+         x="97.849998"
+         y="366.32001"
+         style="font-size:12px;font-family:Arial"
+         textLength="45.360001"
          lengthAdjust="spacingAndGlyphs"
          id="text24876">2024 fall</text>
       <text
-         x="97.85"
-         y="379.08"
-         style="font-size: 12.00px; font-family: &quot;Arial&quot;;"
-         textLength="62.70px"
+         x="97.849998"
+         y="379.07999"
+         style="font-size:12px;font-family:Arial"
+         textLength="62.700001"
          lengthAdjust="spacingAndGlyphs"
          id="text24877">2025 spring</text>
       <rect
-         x="79.62"
+         x="79.620003"
          y="385.41"
          width="141.56"
-         height="42.11"
-         style="stroke-width: 0.00; stroke: none; fill: #FFFFFF;"
+         height="42.110001"
+         style="fill:#ffffff;stroke:none;stroke-width:0"
          id="rect24877" />
       <text
-         x="79.62"
-         y="395.27"
-         style="font-size: 12.00px; font-weight: bold; font-family: &quot;Arial&quot;;"
-         textLength="60.66px"
+         x="79.620003"
+         y="395.26999"
+         style="font-weight:bold;font-size:12px;font-family:Arial"
+         textLength="60.66"
          lengthAdjust="spacingAndGlyphs"
          id="text24878">Fire Zones</text>
       <rect
-         x="79.62"
-         y="402.01"
+         x="79.620003"
+         y="402.01001"
          width="12.76"
          height="12.76"
-         style="stroke-width: 0.00; stroke: none;"
+         style="stroke:none;stroke-width:0"
          id="rect24878" />
       <rect
-         x="80.04"
-         y="402.43"
+         x="80.040001"
+         y="402.42999"
          width="11.91"
          height="11.91"
-         style="stroke-width: 0.64; stroke: #999999; stroke-linecap: butt; stroke-linejoin: miter; fill: #C8E0C8; fill-opacity: 0.80;"
+         style="fill:#c8e0c8;fill-opacity:0.8;stroke:#999999;stroke-width:0.64;stroke-linecap:butt;stroke-linejoin:miter"
          id="rect24879" />
       <rect
-         x="79.62"
-         y="414.76"
+         x="79.620003"
+         y="414.76001"
          width="12.76"
          height="12.76"
-         style="stroke-width: 0.00; stroke: none;"
+         style="stroke:none;stroke-width:0"
          id="rect24880" />
       <rect
-         x="80.04"
+         x="80.040001"
          y="415.19"
          width="11.91"
          height="11.91"
-         style="stroke-width: 0.64; stroke: #999999; stroke-linecap: butt; stroke-linejoin: miter; fill: #E8D0E8; fill-opacity: 0.80;"
+         style="fill:#e8d0e8;fill-opacity:0.8;stroke:#999999;stroke-width:0.64;stroke-linecap:butt;stroke-linejoin:miter"
          id="rect24881" />
       <text
-         x="97.85"
-         y="412.68"
-         style="font-size: 12.00px; font-family: &quot;Arial&quot;;"
-         textLength="116.69px"
+         x="97.849998"
+         y="412.67999"
+         style="font-size:12px;font-family:Arial"
+         textLength="116.69"
          lengthAdjust="spacingAndGlyphs"
          id="text24881">Fort Nelson Fire Zone</text>
       <text
-         x="97.85"
+         x="97.849998"
          y="425.44"
-         style="font-size: 12.00px; font-family: &quot;Arial&quot;;"
-         textLength="123.33px"
+         style="font-size:12px;font-family:Arial"
+         textLength="123.33"
          lengthAdjust="spacingAndGlyphs"
          id="text24882">Fort St. John Fire Zone</text>
     </g>
